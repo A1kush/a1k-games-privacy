@@ -65,9 +65,9 @@
       </section>
 
       <section class="section">
-        <h2>Ads, analytics, and Google Play Billing</h2>
-        <p>This release uses no third-party advertising or behavioral analytics SDKs. The Android build includes Google Play Billing Library 9.1.0 and the merged <code>com.android.vending.BILLING</code>, <code>INTERNET</code>, and <code>ACCESS_NETWORK_STATE</code> permissions for the optional storefront.</p>
-        <p>When you open the shop, the app may ask Google Play for product availability and pricing. In builds without a trusted native purchase-verification service, checkout and purchase restoration remain disabled. A1 Kush does not receive payment-card details or personal information. Google Play may process catalog requests and any store transactions under its own privacy notices.</p>
+        <h2>Ads, analytics, and permissions (SDK-free release vs earlier builds)</h2>
+        <p>Starting with the SDK-free Android release (<strong>com.a1k.beastbound, version 0.115 / code 115</strong>), Beast Budz declares <strong>zero Android permissions</strong> and includes <strong>no Google Play Billing SDK, no advertising SDK, no analytics SDK, and no Google DataTransport telemetry</strong>. The game runs completely offline.</p>
+        <p>Earlier testing builds that may still remain on Play tracks (such as code 62) included Google Play Billing Library 9.1.0 and the merged <code>com.android.vending.BILLING</code>, <code>INTERNET</code>, and <code>ACCESS_NETWORK_STATE</code> permissions for catalog queries only, with checkout and purchase restoration disabled. Google Play may process catalog requests and technical diagnostics for those earlier builds under its own privacy notices.</p>
       </section>
 
       <section class="section">
